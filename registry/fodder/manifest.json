@@ -35,6 +35,12 @@
                 "apps/fodder/",
                 "apps/fodder/"
             ]
+        },
+        {
+            "treatment": "contents.mkdir",
+            "arguments": [
+                "apps/fodder/Data/Dos_CD"
+            ]
         }
     ],
     "external_resources": [
